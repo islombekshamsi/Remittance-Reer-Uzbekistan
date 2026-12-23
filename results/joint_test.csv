@@ -1,0 +1,7 @@
+stat,actual,p_two,p_one
+median t / 5% critical value,1.0164860608316912,0.0104,0.0098
+mean t / 5% critical value,0.9836729684467717,0.0086,0.0082
+significant with same sign,13.0,0.0082,0.008
+all same sign,22.0,0.1658,0.1332
+"median, no trend only",1.0437457497611662,0.0204,0.0192
+"median, trend only",1.0040018584722339,0.028,0.0146
