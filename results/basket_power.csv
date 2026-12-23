@@ -1,0 +1,17 @@
+trend,outcome,detect
+0,Bruegel REER,0.9375
+0,US,0.0
+0,RU,0.0
+0,CN,0.615
+0,KZ,0.0775
+0,TR,0.0
+0,DE,0.125
+0,Rebuilt REER,0.5575
+1,Bruegel REER,0.6175
+1,US,0.0875
+1,RU,0.0425
+1,CN,0.45
+1,KZ,0.005
+1,TR,0.0
+1,DE,0.9025
+1,Rebuilt REER,0.0675

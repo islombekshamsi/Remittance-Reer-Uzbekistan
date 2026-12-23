@@ -13,9 +13,16 @@
     python namozov_spec.py         # extra check, not reported in the paper
     python joint_test.py           # joint test of the 22 models, power (about 2 minutes)
     python bilateral.py            # Table 4 (about 1 minute)
-    python cross_country.py        # Table 5, 82 countries
-    python cross_country_checks.py # Table 5, wrong-country placebo and power (about 2 minutes)
-    python fig3_cross_country.py   # Figure 3
+    python cross_country.py        # Table 6, 82 countries
+    python cross_country_checks.py # Table 6, wrong-country placebo and power (about 2 minutes)
+    python fig3_cross_country.py   # Figure 4
+    python basket.py               # Table 5, REER rebuilt from raw data (about 1 minute)
+    python dollar_component.py     # Table 5, som against dollar and dollar against partners
+    python wrong_reer.py           # Section 5.6, other countries' REERs, and the joint tests in Table 5 (about 5 minutes)
+    python panel_placebo.py        # Table 7, pooled regressions (about 3 minutes)
+    python panel_longrun.py        # Section 5.8, long-run values
+    python reer_split.py
+    python fig_split_pooled.py     # Figures 3 and 5
     python figures.py
 
 All simulations are seeded. Results are written to `results/`, figures to `figures/`.
@@ -31,7 +38,9 @@ All simulations are seeded. Results are written to `results/`, figures to `figur
 | `wb_uzbekistan_sectors.csv` | World Bank: NV.SRV.TOTL.ZS, NV.IND.MANF.ZS, NV.AGR.TOTL.ZS, NV.IND.TOTL.ZS, NE.EXP.GNFS.ZS |
 | `imf_cpi_monthly.csv`, `imf_fx_monthly.csv` | IMF CPI (PCPI_IX) and IFS (ENDA_XDC_USD_RATE) through DBnomics. The Kazakh CPI has an unspliced base change in January 2020 and is not used |
 | `bis_cpi_russia_monthly.csv` | BIS long CPI series M.RU.628 through DBnomics |
+| `partners_cpi_monthly.csv`, `partners_fx_monthly.csv` | IMF CPI (PCPI_IX) and IFS (ENDA_XDC_USD_RATE; U2 is the euro area) through DBnomics, six significant digits. `basket.py` replaces the Kazakh change of base in January 2020 by the mean of the two neighbouring months |
+| `uz_trade_by_partner.csv` | IMF Direction of Trade through DBnomics: exports TXG_FOB_USD and imports TMG_CIF_USD of Uzbekistan, 2018-2023, million US dollars; W00 is the world |
 
-Values are rounded to two or three decimals. Of the older files in `data/raw/`, the paper uses only the Central Bank exchange rates (Table 4) and US consumer prices (Table 5).
+Values are rounded to two or three decimals. Of the older files in `data/raw/`, the paper uses only the Central Bank exchange rates (Table 4) and US consumer prices (Tables 6 and 7).
 
 Remittances = compensation of employees (credit) + personal transfers (credit), which equals the World Bank series BX.TRF.PWKR.CD.DT in every year from 2008 to 2025.

@@ -1,0 +1,145 @@
+countries,years,model,se,false
+10,20,FE,classical,0.432
+10,20,FE,clustered,0.114
+10,20,FE,DK,0.498
+10,20,FE+year,classical,0.428
+10,20,FE+year,clustered,0.11
+10,20,FE+year,DK,0.492
+10,20,FE+year+trends,classical,0.244
+10,20,FE+year+trends,clustered,0.076
+10,20,FE+year+trends,DK,0.368
+10,20,dynamic FE+year,classical,0.12
+10,20,dynamic FE+year,clustered,0.12
+10,20,dynamic FE+year,DK,0.226
+10,20,differences+year,classical,0.056
+10,20,differences+year,clustered,0.086
+10,20,differences+year,DK,0.174
+10,20,ECM FE+year,classical,0.146
+10,20,ECM FE+year,clustered,0.094
+10,20,ECM FE+year,DK,0.292
+10,46,FE,classical,0.63
+10,46,FE,clustered,0.08
+10,46,FE,DK,0.448
+10,46,FE+year,classical,0.54
+10,46,FE+year,clustered,0.104
+10,46,FE+year,DK,0.4
+10,46,FE+year+trends,classical,0.378
+10,46,FE+year+trends,clustered,0.068
+10,46,FE+year+trends,DK,0.294
+10,46,dynamic FE+year,classical,0.106
+10,46,dynamic FE+year,clustered,0.082
+10,46,dynamic FE+year,DK,0.098
+10,46,differences+year,classical,0.08
+10,46,differences+year,clustered,0.072
+10,46,differences+year,DK,0.14
+10,46,ECM FE+year,classical,0.114
+10,46,ECM FE+year,clustered,0.102
+10,46,ECM FE+year,DK,0.148
+15,20,FE,classical,0.44
+15,20,FE,clustered,0.094
+15,20,FE,DK,0.492
+15,20,FE+year,classical,0.45
+15,20,FE+year,clustered,0.104
+15,20,FE+year,DK,0.496
+15,20,FE+year+trends,classical,0.278
+15,20,FE+year+trends,clustered,0.068
+15,20,FE+year+trends,DK,0.384
+15,20,dynamic FE+year,classical,0.13
+15,20,dynamic FE+year,clustered,0.09
+15,20,dynamic FE+year,DK,0.252
+15,20,differences+year,classical,0.054
+15,20,differences+year,clustered,0.072
+15,20,differences+year,DK,0.158
+15,20,ECM FE+year,classical,0.138
+15,20,ECM FE+year,clustered,0.118
+15,20,ECM FE+year,DK,0.262
+15,46,FE,classical,0.608
+15,46,FE,clustered,0.084
+15,46,FE,DK,0.446
+15,46,FE+year,classical,0.544
+15,46,FE+year,clustered,0.108
+15,46,FE+year,DK,0.378
+15,46,FE+year+trends,classical,0.378
+15,46,FE+year+trends,clustered,0.07
+15,46,FE+year+trends,DK,0.278
+15,46,dynamic FE+year,classical,0.12
+15,46,dynamic FE+year,clustered,0.086
+15,46,dynamic FE+year,DK,0.1
+15,46,differences+year,classical,0.098
+15,46,differences+year,clustered,0.09
+15,46,differences+year,DK,0.132
+15,46,ECM FE+year,classical,0.118
+15,46,ECM FE+year,clustered,0.104
+15,46,ECM FE+year,DK,0.146
+25,20,FE,classical,0.392
+25,20,FE,clustered,0.078
+25,20,FE,DK,0.434
+25,20,FE+year,classical,0.406
+25,20,FE+year,clustered,0.096
+25,20,FE+year,DK,0.46
+25,20,FE+year+trends,classical,0.274
+25,20,FE+year+trends,clustered,0.098
+25,20,FE+year+trends,DK,0.386
+25,20,dynamic FE+year,classical,0.098
+25,20,dynamic FE+year,clustered,0.062
+25,20,dynamic FE+year,DK,0.212
+25,20,differences+year,classical,0.062
+25,20,differences+year,clustered,0.076
+25,20,differences+year,DK,0.158
+25,20,ECM FE+year,classical,0.118
+25,20,ECM FE+year,clustered,0.082
+25,20,ECM FE+year,DK,0.25
+25,46,FE,classical,0.662
+25,46,FE,clustered,0.106
+25,46,FE,DK,0.44
+25,46,FE+year,classical,0.578
+25,46,FE+year,clustered,0.078
+25,46,FE+year,DK,0.434
+25,46,FE+year+trends,classical,0.374
+25,46,FE+year+trends,clustered,0.074
+25,46,FE+year+trends,DK,0.258
+25,46,dynamic FE+year,classical,0.12
+25,46,dynamic FE+year,clustered,0.062
+25,46,dynamic FE+year,DK,0.102
+25,46,differences+year,classical,0.098
+25,46,differences+year,clustered,0.072
+25,46,differences+year,DK,0.1
+25,46,ECM FE+year,classical,0.114
+25,46,ECM FE+year,clustered,0.072
+25,46,ECM FE+year,DK,0.14
+40,20,FE,classical,0.406
+40,20,FE,clustered,0.062
+40,20,FE,DK,0.452
+40,20,FE+year,classical,0.404
+40,20,FE+year,clustered,0.064
+40,20,FE+year,DK,0.464
+40,20,FE+year+trends,classical,0.252
+40,20,FE+year+trends,clustered,0.072
+40,20,FE+year+trends,DK,0.36
+40,20,dynamic FE+year,classical,0.072
+40,20,dynamic FE+year,clustered,0.044
+40,20,dynamic FE+year,DK,0.172
+40,20,differences+year,classical,0.056
+40,20,differences+year,clustered,0.062
+40,20,differences+year,DK,0.142
+40,20,ECM FE+year,classical,0.078
+40,20,ECM FE+year,clustered,0.054
+40,20,ECM FE+year,DK,0.212
+40,46,FE,classical,0.738
+40,46,FE,clustered,0.148
+40,46,FE,DK,0.424
+40,46,FE+year,classical,0.55
+40,46,FE+year,clustered,0.072
+40,46,FE+year,DK,0.392
+40,46,FE+year+trends,classical,0.36
+40,46,FE+year+trends,clustered,0.046
+40,46,FE+year+trends,DK,0.284
+40,46,dynamic FE+year,classical,0.11
+40,46,dynamic FE+year,clustered,0.076
+40,46,dynamic FE+year,DK,0.118
+40,46,differences+year,classical,0.098
+40,46,differences+year,clustered,0.054
+40,46,differences+year,DK,0.092
+40,46,ECM FE+year,classical,0.126
+40,46,ECM FE+year,clustered,0.074
+40,46,ECM FE+year,DK,0.152

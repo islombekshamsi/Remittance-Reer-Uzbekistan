@@ -1,0 +1,6 @@
+outcome,median_z,p_joint,n_sig,n_pos,p_nsig,n_pos_no_trend
+"Bruegel REER, same quarters",0.9153709551304723,0.029,8,22,0.039,11
+Rebuilt REER,0.45897091964855924,0.3695,0,20,1.0,11
+Rebuilt REER without Russia,0.9686377986395309,0.017,10,22,0.0205,11
+som against the dollar,-0.030127622895597495,0.936,3,11,0.141,1
+dollar against partners (Bruegel),0.5978721557948743,0.164,5,20,0.0785,11

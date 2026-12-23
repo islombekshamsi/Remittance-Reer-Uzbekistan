@@ -1,0 +1,55 @@
+el,model,se,conv,placebo
+0.05,FE,classical,0.875,0.05
+0.05,FE,clustered,0.29,0.15
+0.05,FE,DK,0.39,0.185
+0.05,FE+year,classical,0.98,0.62
+0.05,FE+year,clustered,0.635,0.615
+0.05,FE+year,DK,0.905,0.64
+0.05,FE+year+trends,classical,0.87,0.57
+0.05,FE+year+trends,clustered,0.585,0.58
+0.05,FE+year+trends,DK,0.81,0.5
+0.05,dynamic FE+year,classical,0.99,0.98
+0.05,dynamic FE+year,clustered,0.955,0.95
+0.05,dynamic FE+year,DK,0.94,0.88
+0.05,differences+year,classical,0.56,0.5
+0.05,differences+year,clustered,0.56,0.535
+0.05,differences+year,DK,0.61,0.525
+0.05,ECM FE+year,classical,0.95,0.875
+0.05,ECM FE+year,clustered,0.855,0.85
+0.05,ECM FE+year,DK,0.915,0.805
+0.1,FE,classical,1.0,0.94
+0.1,FE,clustered,0.98,0.91
+0.1,FE,DK,0.965,0.785
+0.1,FE+year,classical,1.0,0.985
+0.1,FE+year,clustered,0.99,0.98
+0.1,FE+year,DK,1.0,0.94
+0.1,FE+year+trends,classical,1.0,0.995
+0.1,FE+year+trends,clustered,0.955,0.955
+0.1,FE+year+trends,DK,1.0,0.955
+0.1,dynamic FE+year,classical,1.0,1.0
+0.1,dynamic FE+year,clustered,1.0,1.0
+0.1,dynamic FE+year,DK,1.0,1.0
+0.1,differences+year,classical,0.98,0.98
+0.1,differences+year,clustered,0.945,0.935
+0.1,differences+year,DK,0.955,0.94
+0.1,ECM FE+year,classical,1.0,1.0
+0.1,ECM FE+year,clustered,0.985,0.985
+0.1,ECM FE+year,DK,1.0,0.98
+0.2,FE,classical,1.0,1.0
+0.2,FE,clustered,1.0,1.0
+0.2,FE,DK,1.0,1.0
+0.2,FE+year,classical,1.0,1.0
+0.2,FE+year,clustered,1.0,1.0
+0.2,FE+year,DK,1.0,1.0
+0.2,FE+year+trends,classical,1.0,1.0
+0.2,FE+year+trends,clustered,1.0,1.0
+0.2,FE+year+trends,DK,1.0,1.0
+0.2,dynamic FE+year,classical,1.0,1.0
+0.2,dynamic FE+year,clustered,1.0,1.0
+0.2,dynamic FE+year,DK,1.0,1.0
+0.2,differences+year,classical,1.0,1.0
+0.2,differences+year,clustered,1.0,1.0
+0.2,differences+year,DK,1.0,1.0
+0.2,ECM FE+year,classical,1.0,1.0
+0.2,ECM FE+year,clustered,1.0,1.0
+0.2,ECM FE+year,DK,1.0,1.0
